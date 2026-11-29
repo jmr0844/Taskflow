@@ -37,7 +37,7 @@ function TaskDelete(event) { //this is for button
 }
 
 if (typeof document !== "undefined") {
-    document.addEventListener("click", handleTaskDelete);
+    document.addEventListener("click", TaskDelete);
 }
 
 //ANYTHING BELOW THIS LINE IS OPTIONAL AND CAN BE REMOVED IF NOT NEEDED
