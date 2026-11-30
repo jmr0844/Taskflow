@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TaskFlow</title>
-    <link rel="stylesheet" href="style.css>
+    <link rel="stylesheet" href="style.css">
         
     
     <script src="ADD.js" defer></script>
@@ -26,10 +26,10 @@
         <p> Keep track of your schoolwork and stay organized.</p>
     </section>    
 
-    <sectiom class= "dashboard">
+    <section class= "dashboard">
         <h2>My dashboard</h2>
         <p>Add assignments, manage deadlines, and track your progress</p>
-    </sectiom>    
+    </section>    
 
     <section id="add-task">
         <h2>Add a new task</h2>
@@ -42,32 +42,32 @@
             id="task-title"
             name="title"
             placeholder="Enter assignment name"
-            requrired
-        >
-
-        <label for="task-date"> Due Date</label>
-        <input 
-            type="date"
-            id="task-date"
-            name="duedate"
             required
         >
 
-        <label for="task-description"> description</label>
-        <textarea
-            id="task-description"
-            name="description"
-            placeholder="Enter assignment details"
-        ></textarea>
+        <label for="task-description">Description</label>
+                <textarea
+                    id="task-description"
+                    name="description"
+                    placeholder="Enter assignment details"
+                ></textarea>
 
-        <buttom type="submit">Add task</buttom>
+        <label for="task-date">Due Date</label>
+        <input
+                    type="date"
+                    id="task-date"
+                    name="dueDate"
+                    required
+                >
+
+        <button type="submit">Add task</button>
 
     </form>
  </section>
 <section class="task">
     <h2>MY assignments</h2>
 
-    <ul id="task-liar"></ul>
+    <ul id="task-list"></ul>
 </section>
 
     
